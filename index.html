@@ -285,6 +285,12 @@
   .plan--hot .per { color: #c7d2fe; } .plan--hot li::before { color: var(--sc-accent); }
   .plan--hot .cta { background: #fff; color: var(--indigo) !important; }
   @media (max-width: 860px) { .reviews, .plans { grid-template-columns: 1fr; } }
+  .guides { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; }
+  .guide { display: block; padding: 26px 26px 28px; border-radius: 20px; background: var(--sc-surface); border: 1px solid var(--line); color: inherit; text-decoration: none; transition: border-color .2s, transform .2s; }
+  .guide:hover, .guide:focus-visible { border-color: var(--indigo-hi); transform: translateY(-2px); }
+  .guide h3 { font-family: var(--sc-font-display); font-size: 20px; line-height: 1.2; margin: 0 0 10px; }
+  .guide p { color: var(--sc-ink-soft); margin: 0; font-size: 15px; }
+  @media (max-width: 860px) { .guides { grid-template-columns: 1fr; } }
 
   /* ---------- 8 close ---------- */
   .close { position: relative; overflow: clip; }
@@ -322,6 +328,7 @@
   <nav>
     <a href="#custom">Custom builds</a>
     <a href="#work">Our work</a>
+    <a href="#guides">Guides</a>
     <a href="#pricing">Pricing</a>
     <a href="https://calendar.app.google/prtM7DG62QurZsVPA" class="cta calendar-link">Book a free call</a>
   </nav>
@@ -462,13 +469,31 @@
           <p class="sc-body">If someone on your team copies data from one place to another, it can probably happen on its own.</p>
           <p class="sc-body"><a href="/aba-payroll-billing-quickbooks">ABA practices: payroll and billing into QuickBooks, without re-keying &rarr;</a></p>
         </div>
-        <article class="svc" data-sc-tilt="5"><div class="demo d-crm" aria-hidden="true"><span class="k k1">New</span><span class="k k2">Assigned</span><span class="col c1"></span><span class="col c2"></span><span class="chip old">Dana R.</span><span class="chip lead">New lead: Sam K.</span></div><h3>CRM &amp; lead routing</h3><p>New leads scored, routed and followed up automatically. No missed opportunities.</p></article>
+        <article class="svc" data-sc-tilt="5"><div class="demo d-crm" aria-hidden="true"><span class="k k1">New</span><span class="k k2">Assigned</span><span class="col c1"></span><span class="col c2"></span><span class="chip old">Dana R.</span><span class="chip lead">New lead: Sam K.</span></div><h3>CRM &amp; lead routing</h3><p>New leads scored, routed and followed up automatically. No missed opportunities.</p><p><a href="/lead-follow-up">Stop losing leads to slow follow-up →</a></p></article>
         <article class="svc" data-sc-tilt="5"><div class="demo d-doc" aria-hidden="true"><div class="page"><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="stamp">APPROVED</span></div></div><h3>Documents &amp; approvals</h3><p>Proposals, contracts and reports generated from your data, with approval steps built in.</p></article>
         <article class="svc" data-sc-tilt="5"><div class="demo d-mail" aria-hidden="true"><span class="msg">Invoice #1044 sent<b>&#10003;</b></span><span class="msg">Payment reminder<b>&#10003;</b></span><span class="msg">Welcome, new member<b>&#10003;</b></span></div><h3>Email &amp; notifications</h3><p>Follow-ups, alerts and status updates that go out on time without anyone remembering.</p></article>
         <article class="svc" data-sc-tilt="5"><div class="demo d-sheet" aria-hidden="true"><span class="row"></span><span class="row"></span><span class="row"></span><span class="row"></span></div><h3>Spreadsheets &amp; databases</h3><p>Live sync, formatting and dashboards, so the sheet updates itself.</p><p><a href="/manual-data-entry">Stop re-typing the same work →</a></p></article>
         <article class="svc" data-sc-tilt="5"><div class="demo d-link" aria-hidden="true"><span class="wire"></span><span class="wire v"></span><span class="node n1"></span><span class="node n2"></span><span class="node n3"></span><span class="node n4"></span><span class="hub"></span></div><h3>Connecting your tools</h3><p>Two tools or twenty, talking to each other so your team works from one source of truth.</p><p><a href="/tools-dont-talk">When your tools don't talk to each other →</a></p></article>
         <article class="svc" data-sc-tilt="5"><div class="demo d-bars" aria-hidden="true"><span class="bb"></span><span class="bb"></span><span class="bb"></span><span class="bb"></span></div><h3>Reporting &amp; data pipelines</h3><p>Numbers collected, cleaned and reported automatically, so decisions use today's data.</p><p><a href="/monthly-reporting">Stop rebuilding reports every month →</a></p></article>
-        <article class="svc svc--tools"><h3>Built with the right tool</h3><p>We pick what fits your business, not what we like.</p><div class="tools"><span>Zapier</span><span>n8n</span><span>Power Automate</span><span>Google Apps Script</span><span>Excel VBA</span><span>QuickBooks</span><span>Custom code</span></div></article>
+        <article class="svc svc--tools"><h3>Built with the right tool</h3><p>We pick what fits your business, not what we like.</p><p><a href="/saas-surprise-bills">Why your software bills keep growing →</a></p><div class="tools"><span>Zapier</span><span>n8n</span><span>Power Automate</span><span>Google Apps Script</span><span>Excel VBA</span><span>QuickBooks</span><span>Custom code</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6b · Guides: every article, linked from the home page. -->
+  <section id="guides" class="sc-section" data-sc-act="flow" data-sc-drift="#0e0d22">
+    <div class="sc-wrap">
+      <div class="sc-stack" data-sc-in>
+        <h2 class="sc-display sc-display--md">Guides.</h2>
+        <p class="sc-body">Plain-English write-ups of the problems we fix most often.</p>
+      </div>
+      <div class="guides" data-sc-in data-sc-stagger="60">
+        <a class="guide" href="/manual-data-entry"><h3>Stop re-typing the same work</h3><p>Client, amount and order details entered once, checked, then posted to QuickBooks and your sheets.</p></a>
+        <a class="guide" href="/tools-dont-talk"><h3>When your tools don't talk to each other</h3><p>Connect your CRM, invoicing, spreadsheets and inbox, using the tools you already have.</p></a>
+        <a class="guide" href="/monthly-reporting"><h3>Stop rebuilding reports every month</h3><p>Monthly reports and dashboards that fill themselves from live data.</p></a>
+        <a class="guide" href="/lead-follow-up"><h3>Stop losing leads to slow follow-up</h3><p>Capture every inquiry and reply while the lead is still interested.</p></a>
+        <a class="guide" href="/saas-surprise-bills"><h3>Why your software bills keep growing</h3><p>How per-seat and usage pricing stack up, and how to get costs under control.</p></a>
+        <a class="guide" href="/aba-payroll-billing-quickbooks"><h3>ABA payroll and billing into QuickBooks</h3><p>Provider bills and payer invoices, per company, every pay period, without re-keying.</p></a>
       </div>
     </div>
   </section>
@@ -494,7 +519,7 @@
       <div class="plans" data-sc-in data-sc-stagger="90">
         <div class="plan"><h3>Workflow Audit</h3><div class="price">$250</div><p class="per">One-time</p><ul><li>Starts after your free call</li><li>Process analysis</li><li>Automation roadmap</li><li>Tool recommendations</li></ul><a href="https://calendar.app.google/prtM7DG62QurZsVPA" class="cta calendar-link">Book a free call</a></div>
         <div class="plan plan--hot"><h3>Build &amp; Launch</h3><div class="price">$2,500+</div><p class="per">Per project</p><ul><li>Everything in the audit</li><li>Custom automation or app build</li><li>Testing &amp; refinement</li><li>Full documentation</li><li>30 days of support</li></ul><a href="https://calendar.app.google/prtM7DG62QurZsVPA" class="cta calendar-link">Book a free call</a></div>
-        <div class="plan"><h3>Retainer</h3><div class="price">$499</div><p class="per">Per month</p><ul><li>Monthly workflow review</li><li>Performance tuning</li><li>New automation builds</li><li>Priority support</li></ul><a href="https://calendar.app.google/prtM7DG62QurZsVPA" class="cta calendar-link">Book a free call</a></div>
+        <div class="plan"><h3>Retainer</h3><div class="price">$500</div><p class="per">Per month</p><ul><li>Monthly workflow review</li><li>Performance tuning</li><li>New automation builds</li><li>Priority support</li></ul><a href="https://calendar.app.google/prtM7DG62QurZsVPA" class="cta calendar-link">Book a free call</a></div>
       </div>
     </div>
   </section>
@@ -551,7 +576,7 @@
       </div>
       <footer class="foot">
         <span>&copy; 2026 NxtSteps. Automations and custom software for small teams.</span>
-        <span><a href="#custom">Custom builds</a><a href="#pricing">Pricing</a><a href="mailto:hello@nxtsteps.cloud">hello@nxtsteps.cloud</a></span>
+        <span><a href="#custom">Custom builds</a><a href="#guides">Guides</a><a href="#pricing">Pricing</a><a href="mailto:hello@nxtsteps.cloud">hello@nxtsteps.cloud</a></span>
       </footer>
     </div>
   </section>

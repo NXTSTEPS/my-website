@@ -28,7 +28,7 @@ Zapier, n8n, Power Automate, Google Apps Script, Excel VBA, QuickBooks, custom c
 - Free 30-minute discovery call first.
 - Workflow Audit: $250 one-time, after the free call.
 - Build & Launch: $2,500+ per project.
-- Retainer: $499 per month.
+- Retainer: $500 per month.
 
 Clients own their data. NxtSteps owns none. The goal is not to add to the client's tech stack, but a software purchase is sometimes still needed.
 
